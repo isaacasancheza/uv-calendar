@@ -1,0 +1,179 @@
+{
+    "events": [
+        {
+            "name": "Festivo",
+            "start_date": "2026-02-02",
+            "end_date": "2026-02-02"
+        },
+        {
+            "name": "Inicio de clases",
+            "start_date": "2026-02-09",
+            "end_date": "2026-02-09"
+        },
+        {
+            "name": "Festivo",
+            "start_date": "2026-02-16",
+            "end_date": "2026-02-17"
+        },
+        {
+            "name": "Inhábil académicos y estudiantes",
+            "start_date": "2026-02-22",
+            "end_date": "2026-02-22"
+        },
+        {
+            "name": "Festivo",
+            "start_date": "2026-03-16",
+            "end_date": "2026-03-16"
+        },
+        {
+            "name": "Festivo",
+            "start_date": "2026-03-18",
+            "end_date": "2026-03-18"
+        },
+        {
+            "name": "Vacaciones",
+            "start_date": "2026-03-30",
+            "end_date": "2026-04-03"
+        },
+        {
+            "name": "Festivo",
+            "start_date": "2026-05-01",
+            "end_date": "2026-05-01"
+        },
+        {
+            "name": "Inhábil académicos y estudiantes",
+            "start_date": "2026-05-10",
+            "end_date": "2026-05-10"
+        },
+        {
+            "name": "Festivo",
+            "start_date": "2026-05-15",
+            "end_date": "2026-05-15"
+        },
+        {
+            "name": "FILU",
+            "start_date": "2026-05-22",
+            "end_date": "2026-05-31"
+        },
+        {
+            "name": "Inscripción en línea (IL)",
+            "start_date": "2026-06-01",
+            "end_date": "2026-06-03"
+        },
+        {
+            "name": "Fin de clases",
+            "start_date": "2026-06-05",
+            "end_date": "2026-06-05"
+        },
+        {
+            "name": "Exámenes ordinarios",
+            "start_date": "2026-06-08",
+            "end_date": "2026-06-12"
+        },
+        {
+            "name": "Exámenes ordinarios",
+            "start_date": "2026-06-15",
+            "end_date": "2026-06-19"
+        },
+        {
+            "name": "Exámenes extraordinarios",
+            "start_date": "2026-06-22",
+            "end_date": "2026-06-26"
+        },
+        {
+            "name": "Exámenes a título de suficiencia",
+            "start_date": "2026-06-29",
+            "end_date": "2026-07-03"
+        },
+        {
+            "name": "Vacaciones",
+            "start_date": "2026-07-13",
+            "end_date": "2026-07-31"
+        },
+        {
+            "name": "Curso de inducción",
+            "start_date": "2026-08-10",
+            "end_date": "2026-08-14"
+        },
+        {
+            "name": "Inicio de clases",
+            "start_date": "2026-08-17",
+            "end_date": "2026-08-17"
+        },
+        {
+            "name": "Festivo",
+            "start_date": "2026-09-16",
+            "end_date": "2026-09-16"
+        },
+        {
+            "name": "Festivo",
+            "start_date": "2026-11-01",
+            "end_date": "2026-11-02"
+        },
+        {
+            "name": "Festivo",
+            "start_date": "2026-11-16",
+            "end_date": "2026-11-16"
+        },
+        {
+            "name": "Inscripción en línea (IL)",
+            "start_date": "2026-11-30",
+            "end_date": "2026-12-02"
+        },
+        {
+            "name": "Fin de clases",
+            "start_date": "2026-12-02",
+            "end_date": "2026-12-02"
+        },
+        {
+            "name": "Exámenes ordinarios",
+            "start_date": "2026-12-03",
+            "end_date": "2026-12-04"
+        },
+        {
+            "name": "Exámenes ordinarios",
+            "start_date": "2026-12-07",
+            "end_date": "2026-12-11"
+        },
+        {
+            "name": "Exámenes ordinarios",
+            "start_date": "2026-12-14",
+            "end_date": "2026-12-16"
+        },
+        {
+            "name": "Vacaciones",
+            "start_date": "2026-12-17",
+            "end_date": "2026-12-18"
+        },
+        {
+            "name": "Vacaciones",
+            "start_date": "2026-12-21",
+            "end_date": "2026-12-24"
+        },
+        {
+            "name": "Festivo",
+            "start_date": "2026-12-25",
+            "end_date": "2026-12-25"
+        },
+        {
+            "name": "Vacaciones",
+            "start_date": "2026-12-28",
+            "end_date": "2026-12-31"
+        },
+        {
+            "name": "Festivo",
+            "start_date": "2027-01-01",
+            "end_date": "2027-01-01"
+        },
+        {
+            "name": "Exámenes extraordinarios",
+            "start_date": "2027-01-04",
+            "end_date": "2027-01-08"
+        },
+        {
+            "name": "Exámenes a título de suficiencia",
+            "start_date": "2027-01-11",
+            "end_date": "2027-01-15"
+        }
+    ]
+}
